@@ -1,0 +1,29 @@
+Baseline Reproduction - A* search
+============================================================
+
+Phase: Baseline Reproduction
+Repository: https://github.com/aimacode/aima-python
+Reference commit: f104e03
+Current commit: f104e03fdc1582f014b3a4c93f1a9b7d2da70114
+Source notebook: search.ipynb
+Algorithm: A*
+Heuristic: Manhattan Distance
+Problem: EightPuzzle
+Instance id: 1
+Initial state: (2, 4, 3, 1, 5, 6, 7, 8, 0)
+Goal state: (1, 2, 3, 4, 5, 6, 7, 8, 0)
+Original solution: ['LEFT', 'UP', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT']
+Reproduced solution: ['LEFT', 'UP', 'UP', 'LEFT', 'DOWN', 'RIGHT', 'DOWN', 'RIGHT']
+Original solution cost: 8
+Solution cost: 8
+Nodes expanded: 16
+Nodes generated: 46
+Goal tests: 17
+Final state: (1, 2, 3, 4, 5, 6, 7, 8, 0)
+Exact solution match: True
+Solution cost match: True
+Goal reached: True
+Python version: 3.11.0 (v3.11.0:deaf509e8f, Oct 24 2022, 14:43:23) [Clang 13.0.0 (clang-1300.0.29.30)]
+Processor: i386
+Operating system: macOS-12.7.6-x86_64-i386-64bit
+Timestamp: 2026-12-01T20:01:29.312399
