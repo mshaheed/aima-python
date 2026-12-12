@@ -1,0 +1,291 @@
+EXTENSION AND EVALUATION EXPERIMENT LOG
+================================================================================
+
+REPOSITORY INFORMATION
+--------------------------------------------------------------------------------
+Repository: https://github.com/aimacode/aima-python
+Reference Commit: f104e03
+Current Commit: e54ee24200220cf6c312bd288f1d6eac1acaf85a
+
+ENVIRONMENT INFORMATION
+--------------------------------------------------------------------------------
+Python Version: 3.11.0 (v3.11.0:deaf509e8f, Oct 24 2022, 14:43:23) [Clang 13.0.0 (clang-1300.0.29.30)]
+Operating System: macOS-12.7.6-x86_64-i386-64bit
+Processor: i386
+Machine: x86_64
+Timestamp: 2026-12-12T16:09:15.072432
+
+EXPERIMENTAL SETTINGS
+--------------------------------------------------------------------------------
+Random Seed: 0
+Instances Per Problem: 10
+Minimum Scramble Moves: 5
+Maximum Scramble Moves: 15
+Algorithms: A*, IDA*, RBFS
+Heuristics: Manhattan Distance, Linear Conflict
+Timing Method: Python timeit.Timer
+Timing Repetitions: 7
+Timing Loops: 1
+Timing Statistic: Mean
+Timing Unit: Milliseconds
+Memory Method: Python tracemalloc
+Memory Repetitions: 1
+Memory Metric: Peak traced Python allocations
+Memory Unit: KiB
+
+8-PUZZLE GENERATED INSTANCES
+--------------------------------------------------------------------------------
+Instance 1
+Initial State: (2, 0, 3, 1, 7, 4, 5, 8, 6)
+Scramble Moves: 11
+
+Instance 2
+Initial State: (5, 2, 3, 1, 4, 0, 7, 8, 6)
+Scramble Moves: 9
+
+Instance 3
+Initial State: (4, 1, 2, 0, 6, 3, 7, 5, 8)
+Scramble Moves: 13
+
+Instance 4
+Initial State: (6, 2, 0, 1, 7, 3, 5, 4, 8)
+Scramble Moves: 14
+
+Instance 5
+Initial State: (1, 2, 3, 8, 4, 0, 7, 5, 6)
+Scramble Moves: 13
+
+Instance 6
+Initial State: (4, 1, 3, 2, 5, 6, 0, 7, 8)
+Scramble Moves: 8
+
+Instance 7
+Initial State: (1, 5, 2, 4, 3, 6, 7, 8, 0)
+Scramble Moves: 6
+
+Instance 8
+Initial State: (3, 0, 6, 1, 4, 5, 7, 8, 2)
+Scramble Moves: 13
+
+Instance 9
+Initial State: (0, 1, 3, 4, 8, 2, 7, 5, 6)
+Scramble Moves: 14
+
+Instance 10
+Initial State: (0, 1, 5, 4, 3, 2, 7, 8, 6)
+Scramble Moves: 8
+
+8-PUZZLE DETAILED RESULTS
+--------------------------------------------------------------------------------
+   Instance  Scramble Moves Algorithm          Heuristic  Nodes Expanded  Nodes Generated  Goal Tests  Solution Cost  Execution Time (ms)  Peak Memory (KiB)  Goal Reached               Initial State
+ Instance 1              11        A* Manhattan Distance              26               73          27             11                1.484             21.398          True (2, 0, 3, 1, 7, 4, 5, 8, 6)
+ Instance 1              11        A*    Linear Conflict              19               53          20             11                1.010             18.586          True (2, 0, 3, 1, 7, 4, 5, 8, 6)
+ Instance 1              11      IDA* Manhattan Distance              32               90          33             11                0.590             15.672          True (2, 0, 3, 1, 7, 4, 5, 8, 6)
+ Instance 1              11      IDA*    Linear Conflict              24               68          25             11                1.263             16.875          True (2, 0, 3, 1, 7, 4, 5, 8, 6)
+ Instance 1              11      RBFS Manhattan Distance              14               39          15             11                0.252             11.695          True (2, 0, 3, 1, 7, 4, 5, 8, 6)
+ Instance 1              11      RBFS    Linear Conflict              13               37          14             11                0.786             13.328          True (2, 0, 3, 1, 7, 4, 5, 8, 6)
+ Instance 2               9        A* Manhattan Distance              20               56          21              9                0.582             18.156          True (5, 2, 3, 1, 4, 0, 7, 8, 6)
+ Instance 2               9        A*    Linear Conflict              17               49          18              9                1.019             15.656          True (5, 2, 3, 1, 4, 0, 7, 8, 6)
+ Instance 2               9      IDA* Manhattan Distance              16               44          17              9                0.267             13.109          True (5, 2, 3, 1, 4, 0, 7, 8, 6)
+ Instance 2               9      IDA*    Linear Conflict              16               44          17              9                0.674             14.484          True (5, 2, 3, 1, 4, 0, 7, 8, 6)
+ Instance 2               9      RBFS Manhattan Distance              57              153          58              9                0.965             12.609          True (5, 2, 3, 1, 4, 0, 7, 8, 6)
+ Instance 2               9      RBFS    Linear Conflict              54              146          55              9                3.070             14.258          True (5, 2, 3, 1, 4, 0, 7, 8, 6)
+ Instance 3              13        A* Manhattan Distance               7               20           8              7                0.168              7.578          True (4, 1, 2, 0, 6, 3, 7, 5, 8)
+ Instance 3              13        A*    Linear Conflict               7               20           8              7                0.408              8.898          True (4, 1, 2, 0, 6, 3, 7, 5, 8)
+ Instance 3              13      IDA* Manhattan Distance               7               20           8              7                0.128              9.266          True (4, 1, 2, 0, 6, 3, 7, 5, 8)
+ Instance 3              13      IDA*    Linear Conflict               7               20           8              7                0.300             10.711          True (4, 1, 2, 0, 6, 3, 7, 5, 8)
+ Instance 3              13      RBFS Manhattan Distance               7               20           8              7                0.124              7.625          True (4, 1, 2, 0, 6, 3, 7, 5, 8)
+ Instance 3              13      RBFS    Linear Conflict               7               20           8              7                0.425              9.328          True (4, 1, 2, 0, 6, 3, 7, 5, 8)
+ Instance 4              14        A* Manhattan Distance              44              122          45             14                1.713             28.609          True (6, 2, 0, 1, 7, 3, 5, 4, 8)
+ Instance 4              14        A*    Linear Conflict              43              119          44             14                2.429             29.961          True (6, 2, 0, 1, 7, 3, 5, 4, 8)
+ Instance 4              14      IDA* Manhattan Distance              23               63          24             14                0.398             17.156          True (6, 2, 0, 1, 7, 3, 5, 4, 8)
+ Instance 4              14      IDA*    Linear Conflict              22               60          23             14                0.900             18.180          True (6, 2, 0, 1, 7, 3, 5, 4, 8)
+ Instance 4              14      RBFS Manhattan Distance              25               69          26             14                0.444             15.125          True (6, 2, 0, 1, 7, 3, 5, 4, 8)
+ Instance 4              14      RBFS    Linear Conflict              24               66          25             14                1.267             16.711          True (6, 2, 0, 1, 7, 3, 5, 4, 8)
+ Instance 5              13        A* Manhattan Distance             108              289         109             13                5.833             62.444          True (1, 2, 3, 8, 4, 0, 7, 5, 6)
+ Instance 5              13        A*    Linear Conflict              72              197          73             13                4.779             44.155          True (1, 2, 3, 8, 4, 0, 7, 5, 6)
+ Instance 5              13      IDA* Manhattan Distance             191              517         192             13                3.869             18.522          True (1, 2, 3, 8, 4, 0, 7, 5, 6)
+ Instance 5              13      IDA*    Linear Conflict             127              349         128             13                6.013             19.358          True (1, 2, 3, 8, 4, 0, 7, 5, 6)
+ Instance 5              13      RBFS Manhattan Distance            1556             4285        1557             13               27.897             16.125          True (1, 2, 3, 8, 4, 0, 7, 5, 6)
+ Instance 5              13      RBFS    Linear Conflict            1050             2854        1051             13               56.907             18.070          True (1, 2, 3, 8, 4, 0, 7, 5, 6)
+ Instance 6               8        A* Manhattan Distance              13               37          14              8                0.315             11.508          True (4, 1, 3, 2, 5, 6, 0, 7, 8)
+ Instance 6               8        A*    Linear Conflict              13               37          14              8                0.719             13.391          True (4, 1, 3, 2, 5, 6, 0, 7, 8)
+ Instance 6               8      IDA* Manhattan Distance              14               39          15              8                0.256             12.266          True (4, 1, 3, 2, 5, 6, 0, 7, 8)
+ Instance 6               8      IDA*    Linear Conflict              14               39          15              8                0.550             12.977          True (4, 1, 3, 2, 5, 6, 0, 7, 8)
+ Instance 6               8      RBFS Manhattan Distance              15               41          16              8                0.261              9.773          True (4, 1, 3, 2, 5, 6, 0, 7, 8)
+ Instance 6               8      RBFS    Linear Conflict              15               41          16              8                0.855             11.523          True (4, 1, 3, 2, 5, 6, 0, 7, 8)
+ Instance 7               6        A* Manhattan Distance               7               20           8              6                0.174              8.273          True (1, 5, 2, 4, 3, 6, 7, 8, 0)
+ Instance 7               6        A*    Linear Conflict               7               20           8              6                0.417              9.719          True (1, 5, 2, 4, 3, 6, 7, 8, 0)
+ Instance 7               6      IDA* Manhattan Distance               7               19           8              6                0.112              7.750          True (1, 5, 2, 4, 3, 6, 7, 8, 0)
+ Instance 7               6      IDA*    Linear Conflict               7               19           8              6                0.267              9.836          True (1, 5, 2, 4, 3, 6, 7, 8, 0)
+ Instance 7               6      RBFS Manhattan Distance               7               19           8              6                0.119              6.859          True (1, 5, 2, 4, 3, 6, 7, 8, 0)
+ Instance 7               6      RBFS    Linear Conflict               7               19           8              6                0.431              7.875          True (1, 5, 2, 4, 3, 6, 7, 8, 0)
+ Instance 8              13        A* Manhattan Distance              50              134          51             13                1.803             32.133          True (3, 0, 6, 1, 4, 5, 7, 8, 2)
+ Instance 8              13        A*    Linear Conflict              45              122          46             13                2.883             31.711          True (3, 0, 6, 1, 4, 5, 7, 8, 2)
+ Instance 8              13      IDA* Manhattan Distance              74              201          75             13                1.373             21.964          True (3, 0, 6, 1, 4, 5, 7, 8, 2)
+ Instance 8              13      IDA*    Linear Conflict              68              187          69             13                3.044             18.836          True (3, 0, 6, 1, 4, 5, 7, 8, 2)
+ Instance 8              13      RBFS Manhattan Distance             768             2090         769             13               12.960             20.611          True (3, 0, 6, 1, 4, 5, 7, 8, 2)
+ Instance 8              13      RBFS    Linear Conflict             752             2056         753             13               42.024             18.039          True (3, 0, 6, 1, 4, 5, 7, 8, 2)
+ Instance 9              14        A* Manhattan Distance             138              373         139             14                7.943             75.820          True (0, 1, 3, 4, 8, 2, 7, 5, 6)
+ Instance 9              14        A*    Linear Conflict              97              262          98             14                7.614             60.608          True (0, 1, 3, 4, 8, 2, 7, 5, 6)
+ Instance 9              14      IDA* Manhattan Distance             114              311         115             14                2.261             17.836          True (0, 1, 3, 4, 8, 2, 7, 5, 6)
+ Instance 9              14      IDA*    Linear Conflict              74              204          75             14                3.315             23.133          True (0, 1, 3, 4, 8, 2, 7, 5, 6)
+ Instance 9              14      RBFS Manhattan Distance            1799             4926        1800             14               34.677             16.484          True (0, 1, 3, 4, 8, 2, 7, 5, 6)
+ Instance 9              14      RBFS    Linear Conflict            1125             3163        1126             14               65.813             18.125          True (0, 1, 3, 4, 8, 2, 7, 5, 6)
+Instance 10               8        A* Manhattan Distance              15               42          16              8                0.377             12.305          True (0, 1, 5, 4, 3, 2, 7, 8, 6)
+Instance 10               8        A*    Linear Conflict              15               42          16              8                0.807             14.430          True (0, 1, 5, 4, 3, 2, 7, 8, 6)
+Instance 10               8      IDA* Manhattan Distance               8               24           9              8                0.146             10.625          True (0, 1, 5, 4, 3, 2, 7, 8, 6)
+Instance 10               8      IDA*    Linear Conflict               8               24           9              8                0.369             11.445          True (0, 1, 5, 4, 3, 2, 7, 8, 6)
+Instance 10               8      RBFS Manhattan Distance               8               24           9              8                0.153              8.789          True (0, 1, 5, 4, 3, 2, 7, 8, 6)
+Instance 10               8      RBFS    Linear Conflict               8               24           9              8                0.527             10.547          True (0, 1, 5, 4, 3, 2, 7, 8, 6)
+
+8-PUZZLE AVERAGE PERFORMANCE
+--------------------------------------------------------------------------------
+Algorithm          Heuristic  Nodes Expanded  Nodes Generated  Goal Tests  Solution Cost  Execution Time (ms)  Peak Memory (KiB)  Solved Instances
+       A* Manhattan Distance            42.8            116.6        43.8           10.3                2.039             27.823                10
+       A*    Linear Conflict            33.5             92.1        34.5           10.3                2.208             24.712                10
+     IDA* Manhattan Distance            48.6            132.8        49.6           10.3                0.940             14.417                10
+     IDA*    Linear Conflict            36.7            101.4        37.7           10.3                1.670             15.583                10
+     RBFS Manhattan Distance           425.6           1166.6       426.6           10.3                7.785             12.570                10
+     RBFS    Linear Conflict           305.5            842.6       306.5           10.3               17.211             13.780                10
+
+8-PUZZLE BEFORE AND AFTER COMPARISON
+--------------------------------------------------------------------------------
+Algorithm  Nodes Expanded_MD  Nodes Expanded_LC  Expansion Reduction (%)  Execution Time (ms)_MD  Execution Time (ms)_LC  Runtime Reduction (%)  Peak Memory (KiB)_MD  Peak Memory (KiB)_LC  Memory Reduction (%)  Solution Cost_MD  Solution Cost_LC
+       A*               42.8               33.5                   21.729                   2.039                   2.208                 -8.291                27.823                24.712                11.182              10.3              10.3
+     IDA*               48.6               36.7                   24.486                   0.940                   1.670                -77.618                14.417                15.583                -8.094              10.3              10.3
+     RBFS              425.6              305.5                   28.219                   7.785                  17.211               -121.073                12.570                13.780                -9.632              10.3              10.3
+
+15-PUZZLE GENERATED INSTANCES
+--------------------------------------------------------------------------------
+Instance 1
+Initial State: (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+Scramble Moves: 11
+
+Instance 2
+Initial State: (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+Scramble Moves: 9
+
+Instance 3
+Initial State: (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+Scramble Moves: 6
+
+Instance 4
+Initial State: (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+Scramble Moves: 14
+
+Instance 5
+Initial State: (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+Scramble Moves: 10
+
+Instance 6
+Initial State: (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+Scramble Moves: 13
+
+Instance 7
+Initial State: (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+Scramble Moves: 11
+
+Instance 8
+Initial State: (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+Scramble Moves: 15
+
+Instance 9
+Initial State: (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+Scramble Moves: 10
+
+Instance 10
+Initial State: (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+Scramble Moves: 6
+
+15-PUZZLE DETAILED RESULTS
+--------------------------------------------------------------------------------
+   Instance  Scramble Moves Algorithm          Heuristic  Nodes Expanded  Nodes Generated  Goal Tests  Solution Cost  Execution Time (ms)  Peak Memory (KiB)  Goal Reached                                          Initial State
+ Instance 1              11        A* Manhattan Distance              14               43          15             11                0.880             19.808          True (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+ Instance 1              11        A*    Linear Conflict              14               43          15             11                1.526             18.843          True (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+ Instance 1              11      IDA* Manhattan Distance              15               42          16             11                0.481             18.695          True (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+ Instance 1              11      IDA*    Linear Conflict              15               42          16             11                1.097             19.359          True (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+ Instance 1              11      RBFS Manhattan Distance              13               37          14             11                0.532             16.375          True (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+ Instance 1              11      RBFS    Linear Conflict              13               37          14             11                1.368             16.523          True (1, 2, 3, 0, 5, 6, 7, 4, 13, 9, 10, 8, 14, 11, 15, 12)
+ Instance 2               9        A* Manhattan Distance              17               54          18              9                0.894             21.969          True (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+ Instance 2               9        A*    Linear Conflict              17               54          18              9                1.756             21.891          True (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+ Instance 2               9      IDA* Manhattan Distance              15               49          16              9                0.558             17.836          True (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+ Instance 2               9      IDA*    Linear Conflict              15               49          16              9                1.200             24.098          True (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+ Instance 2               9      RBFS Manhattan Distance              40              118          41              9                1.648             17.273          True (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+ Instance 2               9      RBFS    Linear Conflict              40              118          41              9                4.161             18.547          True (2, 5, 3, 4, 1, 6, 0, 7, 9, 10, 11, 8, 13, 14, 15, 12)
+ Instance 3               6        A* Manhattan Distance               8               23           9              6                0.319             12.570          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+ Instance 3               6        A*    Linear Conflict               8               23           9              6                0.676             12.531          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+ Instance 3               6      IDA* Manhattan Distance               6               18           7              6                0.202             12.727          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+ Instance 3               6      IDA*    Linear Conflict               6               18           7              6                0.498             12.406          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+ Instance 3               6      RBFS Manhattan Distance               6               18           7              6                0.254             11.492          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+ Instance 3               6      RBFS    Linear Conflict               6               18           7              6                0.679             11.164          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 11, 12, 10, 0, 14, 15)
+ Instance 4              14        A* Manhattan Distance              58              176          59             14                4.017             49.731          True (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+ Instance 4              14        A*    Linear Conflict              58              176          59             14                6.452             51.163          True (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+ Instance 4              14      IDA* Manhattan Distance              43              127          44             14                1.461             23.327          True (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+ Instance 4              14      IDA*    Linear Conflict              43              127          44             14                3.115             24.942          True (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+ Instance 4              14      RBFS Manhattan Distance              29               83          30             14                1.163             21.578          True (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+ Instance 4              14      RBFS    Linear Conflict              29               83          30             14                2.849             22.695          True (1, 2, 7, 3, 5, 6, 8, 0, 9, 10, 4, 15, 13, 14, 12, 11)
+ Instance 5              10        A* Manhattan Distance              23               73          24             10                1.281             27.531          True (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+ Instance 5              10        A*    Linear Conflict              23               73          24             10                2.335             29.614          True (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+ Instance 5              10      IDA* Manhattan Distance              32               98          33             10                1.162             18.780          True (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+ Instance 5              10      IDA*    Linear Conflict              32               98          33             10                2.434             19.601          True (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+ Instance 5              10      RBFS Manhattan Distance             140              394         141             10                5.494             16.609          True (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+ Instance 5              10      RBFS    Linear Conflict             140              394         141             10               13.466             18.773          True (1, 2, 7, 3, 5, 6, 4, 8, 9, 10, 11, 12, 13, 0, 14, 15)
+ Instance 6              13        A* Manhattan Distance              41              127          42             13                2.498             39.008          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+ Instance 6              13        A*    Linear Conflict              33              102          34             13                3.157             38.688          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+ Instance 6              13      IDA* Manhattan Distance              30               90          31             13                1.067             21.086          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+ Instance 6              13      IDA*    Linear Conflict              23               70          24             13                1.760             22.967          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+ Instance 6              13      RBFS Manhattan Distance              78              240          79             13                3.168             20.289          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+ Instance 6              13      RBFS    Linear Conflict              15               44          16             13                1.529             19.569          True (1, 2, 3, 4, 5, 6, 7, 8, 13, 9, 15, 0, 14, 11, 12, 10)
+ Instance 7              11        A* Manhattan Distance              22               69          23             11                1.126             26.742          True (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+ Instance 7              11        A*    Linear Conflict              22               69          23             11                2.135             26.805          True (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+ Instance 7              11      IDA* Manhattan Distance              18               57          19             11                0.583             19.977          True (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+ Instance 7              11      IDA*    Linear Conflict              18               57          19             11                1.225             21.297          True (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+ Instance 7              11      RBFS Manhattan Distance              40              123          41             11                1.632             20.046          True (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+ Instance 7              11      RBFS    Linear Conflict              40              123          41             11                4.144             21.061          True (5, 1, 3, 4, 2, 6, 7, 8, 9, 14, 10, 12, 0, 13, 11, 15)
+ Instance 8              15        A* Manhattan Distance              24               72          25             15                1.178             26.977          True (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+ Instance 8              15        A*    Linear Conflict              24               72          25             15                2.096             32.356          True (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+ Instance 8              15      IDA* Manhattan Distance              24               72          25             15                0.792             23.477          True (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+ Instance 8              15      IDA*    Linear Conflict              24               72          25             15                1.568             26.007          True (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+ Instance 8              15      RBFS Manhattan Distance              24               72          25             15                1.004             22.539          True (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+ Instance 8              15      RBFS    Linear Conflict              24               72          25             15                2.252             22.766          True (5, 1, 2, 3, 9, 6, 0, 4, 10, 11, 7, 15, 13, 14, 12, 8)
+ Instance 9              10        A* Manhattan Distance              15               49          16             10                0.767             20.594          True (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+ Instance 9              10        A*    Linear Conflict              15               49          16             10                1.522             20.586          True (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+ Instance 9              10      IDA* Manhattan Distance              10               35          11             10                0.330             19.453          True (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+ Instance 9              10      IDA*    Linear Conflict              10               35          11             10                0.753             18.547          True (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+ Instance 9              10      RBFS Manhattan Distance              10               35          11             10                0.481             17.641          True (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+ Instance 9              10      RBFS    Linear Conflict              10               35          11             10                1.158             17.320          True (1, 2, 3, 4, 5, 7, 10, 8, 13, 6, 0, 11, 14, 9, 15, 12)
+Instance 10               6        A* Manhattan Distance               6               22           7              6                0.356             13.203          True (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+Instance 10               6        A*    Linear Conflict               6               22           7              6                0.703             13.141          True (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+Instance 10               6      IDA* Manhattan Distance               6               22           7              6                0.233             14.133          True (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+Instance 10               6      IDA*    Linear Conflict               6               22           7              6                0.504             13.812          True (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+Instance 10               6      RBFS Manhattan Distance               6               22           7              6                0.320             12.945          True (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+Instance 10               6      RBFS    Linear Conflict               6               22           7              6                0.812             12.297          True (1, 2, 3, 4, 5, 10, 6, 8, 9, 14, 7, 11, 13, 0, 15, 12)
+
+15-PUZZLE AVERAGE PERFORMANCE
+--------------------------------------------------------------------------------
+Algorithm          Heuristic  Nodes Expanded  Nodes Generated  Goal Tests  Solution Cost  Execution Time (ms)  Peak Memory (KiB)  Solved Instances
+       A* Manhattan Distance            22.8             70.8        23.8           10.5                1.331             25.813                10
+       A*    Linear Conflict            22.0             68.3        23.0           10.5                2.236             26.562                10
+     IDA* Manhattan Distance            19.9             61.0        20.9           10.5                0.687             18.949                10
+     IDA*    Linear Conflict            19.2             59.0        20.2           10.5                1.415             20.304                10
+     RBFS Manhattan Distance            38.6            114.2        39.6           10.5                1.570             17.679                10
+     RBFS    Linear Conflict            32.3             94.6        33.3           10.5                3.242             18.072                10
+
+15-PUZZLE BEFORE AND AFTER COMPARISON
+--------------------------------------------------------------------------------
+Algorithm  Nodes Expanded_MD  Nodes Expanded_LC  Expansion Reduction (%)  Execution Time (ms)_MD  Execution Time (ms)_LC  Runtime Reduction (%)  Peak Memory (KiB)_MD  Peak Memory (KiB)_LC  Memory Reduction (%)  Solution Cost_MD  Solution Cost_LC
+       A*               22.8               22.0                    3.509                   1.331                   2.236                -67.917                25.813                26.562                -2.899              10.5              10.5
+     IDA*               19.9               19.2                    3.518                   0.687                   1.415               -106.056                18.949                20.304                -7.149              10.5              10.5
+     RBFS               38.6               32.3                   16.321                   1.570                   3.242               -106.530                17.679                18.072                -2.222              10.5              10.5
+
+EXPERIMENT COMPLETION
+--------------------------------------------------------------------------------
+8-Puzzle Configurations: 60
+15-Puzzle Configurations: 60
+Total Configurations: 120
+8-Puzzle All Goals Reached: True
+15-Puzzle All Goals Reached: True
+
+================================================================================
+END OF EXPERIMENT LOG
