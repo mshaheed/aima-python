@@ -1,0 +1,7 @@
+Algorithm,Heuristic,Nodes Expanded,Nodes Generated,Goal Tests,Solution Cost,Execution Time (ms),Peak Memory (KiB),Solved Instances
+A*,Manhattan Distance,22.8,70.8,23.8,10.5,1.3314837999912144,25.81328125,10
+A*,Linear Conflict,22.0,68.3,23.0,10.5,2.2357938999058597,26.56171875,10
+IDA*,Manhattan Distance,19.9,61.0,20.9,10.5,0.6868556285553495,18.9490234375,10
+IDA*,Linear Conflict,19.2,59.0,20.2,10.5,1.4153047570549202,20.30361328125,10
+RBFS,Manhattan Distance,38.6,114.2,39.6,10.5,1.5695865285514239,17.67880859375,10
+RBFS,Linear Conflict,32.3,94.6,33.3,10.5,3.241673871447607,18.07158203125,10

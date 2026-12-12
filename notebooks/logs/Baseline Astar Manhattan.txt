@@ -4,7 +4,7 @@ Baseline Reproduction - A* search
 Phase: Baseline Reproduction
 Repository: https://github.com/aimacode/aima-python
 Reference commit: f104e03
-Current commit: f104e03fdc1582f014b3a4c93f1a9b7d2da70114
+Current commit: e54ee24200220cf6c312bd288f1d6eac1acaf85a
 Source notebook: search.ipynb
 Algorithm: A*
 Heuristic: Manhattan Distance
@@ -26,4 +26,4 @@ Goal reached: True
 Python version: 3.11.0 (v3.11.0:deaf509e8f, Oct 24 2022, 14:43:23) [Clang 13.0.0 (clang-1300.0.29.30)]
 Processor: i386
 Operating system: macOS-12.7.6-x86_64-i386-64bit
-Timestamp: 2026-12-01T20:01:29.312399
+Timestamp: 2026-12-12T00:21:08.705383
